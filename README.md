@@ -1,5 +1,7 @@
 # Jesbin – EDS Portfolio
 
+![Build](https://github.com/jesbinskariah7/eds-portfolio/actions/workflows/main.yaml/badge.svg)
+
 A personal project built on **AEM Edge Delivery Services (EDS)**, used to learn the platform and build custom blocks from scratch.
 
 **Live site:** https://main--eds-portfolio--jesbinskariah7.aem.live/
