@@ -1,0 +1,39 @@
+.accordion .accordion-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.accordion .accordion-item-title {
+  position: relative;
+  padding: 16px 48px 16px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordion .accordion-item-title::-webkit-details-marker {
+  display: none;
+}
+
+.accordion .accordion-item-title::after {
+  content: '+';
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.25em;
+}
+
+.accordion .accordion-item[open] > .accordion-item-title::after {
+  content: '−';
+}
+
+.accordion .accordion-item-title:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 2px;
+}
+
+.accordion .accordion-item-body {
+  padding: 0 16px 16px;
+}
