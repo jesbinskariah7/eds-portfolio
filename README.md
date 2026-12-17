@@ -1,34 +1,34 @@
-# Your Project's Title...
-Your project's description...
+# Jesbin – EDS Portfolio
 
-## Environments
-- Preview: https://main--eds-portfolio--jesbinskariah7.aem.page/
-- Live: https://main--eds-portfolio--jesbinskariah7.aem.live/
+A personal project built on **AEM Edge Delivery Services (EDS)**, used to learn the platform and build custom blocks from scratch.
 
-## Documentation
+**Live site:** https://main--eds-portfolio--jesbinskariah7.aem.live/
 
-Before using the aem-boilerplate, we recommend you to go through the documentation on https://www.aem.live/docs/ and more specifically:
-1. [Developer Tutorial](https://www.aem.live/developer/tutorial)
-2. [The Anatomy of a Project](https://www.aem.live/developer/anatomy-of-a-project)
-3. [Web Performance](https://www.aem.live/developer/keeping-it-100)
-4. [Markup, Sections, Blocks, and Auto Blocking](https://www.aem.live/developer/markup-sections-blocks)
+## Blocks
 
-## Installation
+| Block | Description | Demo |
+|---|---|---|
+| Accordion | FAQ-style accordion using native `<details>`/`<summary>`. One item open at a time via the `name` attribute; keyboard accessible with no click handlers. | [/accordion](https://main--eds-portfolio--jesbinskariah7.aem.live/accordion) |
 
-```sh
-npm i
-```
+## Tech
 
-## Linting
+- AEM Edge Delivery Services
+- Document Authoring (da.live) as the content source
+- Vanilla JavaScript and CSS (no frameworks, no build step)
 
-```sh
-npm run lint
-```
+## Project structure
+
+- `blocks/` – one folder per block (`<name>.js` + `<name>.css`)
+- `scripts/` – page loading and decoration logic
+- `styles/` – global styles
 
 ## Local development
 
-1. Create a new repository based on the `aem-boilerplate` template
-1. Add the [AEM Code Sync GitHub App](https://github.com/apps/aem-code-sync) to the repository
-1. Install the [AEM CLI](https://github.com/adobe/helix-cli): `npm install -g @adobe/aem-cli`
-1. Start AEM Proxy: `aem up` (opens your browser at `http://localhost:3000`)
-1. Open the `eds-portfolio` directory in your favorite IDE and start coding :)
+1. Install the AEM CLI: `npm install -g @adobe/aem-cli`
+2. Start the local server: `aem up` (opens http://localhost:3000)
+
+## Notes
+
+- Fixed a nav dropdown alignment issue in the boilerplate header (`vertical-align: top` on the dropdown button).
+
+Based on Adobe's [aem-boilerplate](https://github.com/adobe/aem-boilerplate).
