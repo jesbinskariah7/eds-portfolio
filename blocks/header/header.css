@@ -30,6 +30,12 @@ header nav[aria-expanded='true'] {
   min-height: 100dvh;
 }
 
+header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
 @media (width >= 900px) {
   header .nav-wrapper {
     position: relative;
@@ -166,6 +172,7 @@ header nav .nav-sections ul {
   list-style: none;
   padding-left: 0;
   font-size: var(--body-font-size-s);
+  justify-content: flex-end;
 }
 
 header nav .nav-sections ul > li {
