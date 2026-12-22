@@ -92,7 +92,7 @@ h6 {
   font-family: var(--heading-font-family);
   font-weight: 600;
   line-height: 1.25;
-  scroll-margin: 40px;
+  scroll-margin-top: calc(var(--nav-height) + 16px);
 }
 
 h1 { font-size: var(--heading-font-size-xxl); }

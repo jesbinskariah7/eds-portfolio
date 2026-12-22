@@ -146,6 +146,15 @@ function decorateButtons(main) {
  * Decorates the main element.
  * @param {Element} main The main element
  */
+function decorateExternalLinks(main) {
+  main.querySelectorAll('a[href]').forEach((link) => {
+    if (['http:', 'https:'].includes(link.protocol)
+        && link.origin !== window.location.origin) {
+      link.target = '_blank';
+      link.relList.add('noopener');
+    }
+  });
+}
 // eslint-disable-next-line import/prefer-default-export
 export function decorateMain(main) {
   decorateIcons(main);
@@ -153,6 +162,7 @@ export function decorateMain(main) {
   decorateSections(main);
   decorateBlocks(main);
   decorateButtons(main);
+  decorateExternalLinks(main);
 }
 
 /**
