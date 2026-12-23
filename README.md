@@ -1,36 +1,55 @@
-# Jesbin – EDS Portfolio
+# Edgefold
 
 ![Build](https://github.com/jesbinskariah7/eds-portfolio/actions/workflows/main.yaml/badge.svg)
 
-A personal project built on **AEM Edge Delivery Services (EDS)**, used to learn the platform and build custom blocks from scratch.
+A concept website exploring modern web engineering with Adobe Experience Manager Edge Delivery Services.
 
-**Live site:** https://main--eds-portfolio--jesbinskariah7.aem.live/
+## Website
 
-## Blocks
+- [Live site](https://main--eds-portfolio--jesbinskariah7.aem.live/)
+- [Preview](https://main--eds-portfolio--jesbinskariah7.aem.page/)
+- [Block Library](https://main--eds-portfolio--jesbinskariah7.aem.live/block-library)
+
+## Custom Blocks
 
 | Block | Description | Demo |
 |---|---|---|
-| Accordion | FAQ-style accordion using native `<details>`/`<summary>`. One item open at a time via the `name` attribute; keyboard accessible with no click handlers. | [/accordion](https://main--eds-portfolio--jesbinskariah7.aem.live/accordion) |
+| Accordion | Native HTML accordion with single-open behaviour. | [View demo](https://main--eds-portfolio--jesbinskariah7.aem.live/accordion) |
 
-## Tech
+## Technology
 
 - AEM Edge Delivery Services
-- Document Authoring (da.live) as the content source
-- Vanilla JavaScript and CSS (no frameworks, no build step)
+- Document Authoring (DA)
+- Vanilla JavaScript and CSS
+- GitHub and AEM Code Sync
 
-## Project structure
+## Project Structure
 
-- `blocks/` – one folder per block (`<name>.js` + `<name>.css`)
-- `scripts/` – page loading and decoration logic
-- `styles/` – global styles
+| Directory | Purpose |
+|---|---|
+| `blocks/` | Reusable block implementations |
+| `scripts/` | Page loading and decoration |
+| `styles/` | Global styles and design tokens |
+| `icons/` | Icons and brand assets |
 
-## Local development
+## Local Development
 
-1. Install the AEM CLI: `npm install -g @adobe/aem-cli`
-2. Start the local server: `aem up` (opens http://localhost:3000)
+```bash
+npm install
+npm install -g @adobe/aem-cli
+aem up
+```
 
-## Notes
+Access the local instance at http://localhost:3000/.
 
-- Fixed a nav dropdown alignment issue in the boilerplate header (`vertical-align: top` on the dropdown button).
+## Code Quality
 
-Based on Adobe's [aem-boilerplate](https://github.com/adobe/aem-boilerplate).
+```bash
+npm run lint
+```
+
+## Author
+
+Developed by Jesbin Skariah.
+
+Based on Adobe's [AEM Boilerplate](https://github.com/adobe/aem-boilerplate).
