@@ -7,15 +7,19 @@ footer {
 footer .footer > div {
   margin: auto;
   max-width: 1200px;
-  padding: 40px 24px 24px;
+  padding: 16px 24px;
 }
 
 footer .footer p {
   margin: 0;
 }
 
-footer .footer p + p {
-  margin-top: 8px;
+footer .footer .default-content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
 }
 
 footer .footer strong {
@@ -29,6 +33,6 @@ footer .footer a:any-link {
 
 @media (width >= 900px) {
   footer .footer > div {
-    padding: 40px 32px 24px;
+    padding: 20px 32px;
   }
 }
